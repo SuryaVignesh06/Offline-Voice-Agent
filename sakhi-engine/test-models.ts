@@ -1,0 +1,1 @@
+import 'dotenv/config'; import { GoogleGenAI } from '@google/genai'; const ai = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY }); ai.models.listModels().then(async (pager) => { for await (const model of pager) { console.log(model.name); } }).catch(e => console.error(e.message));

@@ -1,0 +1,1 @@
+import 'dotenv/config'; import { GoogleGenAI } from '@google/genai'; const ai = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY }); ai.models.generateContent({ model: 'gemini-1.5-flash', contents: 'hello' }).then(res => console.log('1.5-flash works:', res.text)).catch(e => console.error('1.5-flash err:', e.message));
